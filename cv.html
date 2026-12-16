@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    :root {
+      --primary-color: #2D3748;
+      --secondary-color: #4A5568;
+      --accent-color: #3182CE;
+      --background-color: #FFFFFF;
+      --text-color: #1A202C;
+      --skill-dot-color: #857662;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+      color: var(--text-color);
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+      background-color: #f5f5f5;
+    }
+
+    .cv-container {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 2rem;
+      background-color: white;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .sidebar {
+      background-color: var(--primary-color);
+      color: white;
+      padding: 2rem;
+    }
+
+    .main-content {
+      padding: 2rem;
+    }
+
+    .header {
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      color: var(--primary-color);
+      font-size: 2.5rem;
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    h2 {
+      color: var(--accent-color);
+      font-size: 1.5rem;
+      margin: 1.5rem 0 1rem;
+      border-bottom: 2px solid var(--accent-color);
+      padding-bottom: 0.5rem;
+    }
+
+    .sidebar h2 {
+      color: white;
+      border-bottom-color: white;
+    }
+
+    h3 {
+      color: var(--secondary-color);
+      font-size: 1.2rem;
+      margin: 1rem 0 0.5rem;
+    }
+
+    .sidebar h3 {
+      color: #E2E8F0;
+      font-size: 1.1rem;
+      margin-top: 1.5rem;
+    }
+
+    .job-title {
+      color: var(--secondary-color);
+      font-size: 1.25rem;
+      margin: 0.5rem 0;
+    }
+
+    .experience-item {
+      margin-bottom: 1.5rem;
+    }
+
+    .date {
+      color: var(--accent-color);
+      font-weight: 500;
+    }
+
+    .contact-info {
+      margin-bottom: 2rem;
+    }
+
+    .contact-info p {
+      margin: 0.5rem 0;
+    }
+
+    .skill-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.5rem;
+    }
+
+    .skill-name {
+      flex: 1;
+    }
+
+    .skill-dots {
+      display: flex;
+      gap: 3px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--skill-dot-color);
+    }
+
+    .dot.empty {
+      background-color: transparent;
+      border: 1px solid var(--skill-dot-color);
+    }
+
+    .language-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.5rem;
+    }
+
+    .links a {
+      color: var(--accent-color);
+      text-decoration: none;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+      margin: 0.5rem 0;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li::selection, p::selection {
+      background-color: rgba(255, 230, 0, 0.959);
+      color: #333;
+
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background: white;
+      }
+      
+      .cv-container {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-container">
+    <div class="sidebar">
+      <div class="contact-info">
+        <h2>Contacto</h2>
+        <p>📧 balvrod@gmail.com</p>
+        <p>📱 (506) 8492-6888</p>
+        <p>📍 Escazú, San José, Costa Rica</p>
+      </div>
+
+      <div class="skills">
+        <h2>Habilidades Técnicas</h2>
+        
+        <h3>Edición y Postproducción</h3>
+        <div class="skill-item">
+          <span class="skill-name">Adobe Premiere Pro</span>
+          <div class="skill-dots">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Adobe After Effects</span>
+          <div class="skill-dots">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Adobe Photoshop</span>
+          <div class="skill-dots">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Adobe Audition</span>
+          <div class="skill-dots">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Blender</span>
+          <div class="skill-dots">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot empty"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">DaVinci Resolve</span>
+          <div class="skill-dots">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot empty"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Adobe Illustrator</span>
+          <div class="skill-dots">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot empty"></div>
+          </div>
+        </div>
+
+        <h3>Audio y Música</h3>
+        <div class="skill-item">
+          <span class="skill-name">REAPER</span>
+          <div class="skill-dots">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Pro Tools</span>
+          <div class="skill-dots">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot empty"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Ableton Live</span>
+          <div class="skill-dots">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot empty"></div>
+          </div>
+        </div>
+
+        <h3>Desarrollo</h3>
+        <div class="skill-item">
+          <span class="skill-name">HTML/CSS/JavaScript</span>
+          <div class="skill-dots">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot empty"></div><div class="dot empty"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Python</span>
+          <div class="skill-dots">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot empty"></div><div class="dot empty"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Git/Github</span>
+          <div class="skill-dots">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot empty"></div><div class="dot empty"></div>
+          </div>
+        </div>
+
+        <h3>Idiomas</h3>
+        <div class="language-item">
+          <span>Español</span>
+          <span>Nativo</span>
+        </div>
+        <div class="language-item">
+          <span>Esperanto</span>
+          <span>C1</span>
+        </div>
+        <div class="language-item">
+          <span>Inglés</span>
+          <span>B2</span>
+        </div>
+        <div class="language-item">
+          <span>Italiano</span>
+          <span>B1</span>
+        </div>
+        <div class="language-item">
+          <span>Francés</span>
+          <span>Básico</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-content">
+      <div class="header">
+        <h1>Benjamín Álvarez Rodríguez</h1>
+        <p class="job-title">Editor Audiovisual | Motion Designer | Compositor Musical</p>
+      </div>
+
+      <section>
+        <h2>Perfil Profesional</h2>
+        <p>Editor audiovisual y músico con especialización en postproducción, motion graphics y composición musical. Más de 4 años de experiencia en proyectos internacionales, contenido educativo y cortometrajes. Dominio avanzado de Adobe Creative Suite y experiencia en animación 3D. Combino creatividad audiovisual con habilidades técnicas en programación para optimizar flujos de trabajo.</p>
+      </section>
+
+      <section>
+        <h2>Experiencia Profesional</h2>
+        
+        <div class="experience-item">
+          <h3>Editor - Serie Web "Esperanto Senlime"</h3>
+          <p class="date">2023-presente</p>
+          <ul>
+            <li>Edición completa de serie web internacional de 16 episodios</li>
+            <li>Postproducción de contenido multicultural y multilingüe</li>
+            <li>Gestión de material filmado en múltiples países europeos</li>
+            <li>Cliente: TEJO (Organización Mundial de Jóvenes Esperantistas)</li>
+          </ul>
+        </div>
+
+        <div class="experience-item">
+          <h3>Editor de Contenido Educativo - CCK Centroamérica</h3>
+          <p class="date">2021-2022</p>
+          <ul>
+            <li>Edición y postproducción de 8 cursos para plataforma e-learning</li>
+            <li>Desarrollo de contenido para capacitación corporativa</li>
+            <li>Optimización de material educativo para formato digital</li>
+            <li>Manejo de identidad visual corporativa</li>
+          </ul>
+        </div>
+
+        <div class="experience-item">
+          <h3>Motion Graphics Artist - Programa "Artes en Perspectiva"</h3>
+          <p class="date">2021</p>
+          <ul>
+            <li>Diseño y creación de motion graphics para temporada "Ósmosis"</li>
+            <li>Integración de animación 3D usando Blender con motion graphics en After Effects</li>
+            <li>Desarrollo de identidad visual y elementos animados</li>
+          </ul>
+        </div>
+
+        <div class="experience-item">
+          <h3>Profesor de Piano y Violín - Academia de Música Bansbach</h3>
+          <p class="date">2022-2023</p>
+          <ul>
+            <li>Instrucción personalizada en piano y violín</li>
+            <li>Desarrollo de programas de estudio adaptados</li>
+            <li>Preparación de estudiantes para presentaciones</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Logros Destacados</h2>
+        <ul>
+          <li>Selección oficial en Festival Internacional de Cortometrajes Shnit:
+            <ul>
+              <li>"Juegos Artificiales" (2023) - Compositor Musical</li>
+              <li>"Pinchazo" (2021) - Codirector</li>
+              <li>"Hálito" (2020) - Compositor Musical</li>
+              <li>"Alunizaje" (2020) - VFX Artist</li>
+            </ul>
+          </li>
+          <li>Editor principal de serie web internacional "Esperanto Senlime" (16 episodios)</li>
+          <li>Desarrollo e implementación de taller de modelado 3D para jóvenes (TCU-UCR)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Educación</h2>
+        <div class="experience-item">
+          <h3>Bachillerato en Ciencias de la Comunicación Colectiva</h3>
+          <p>Universidad de Costa Rica, 2023</p>
+          <p>Especialidad: Comunicación Audiovisual y Multimedial</p>
+        </div>
+
+        <div class="experience-item">
+          <h3>Técnico Medio en Ejecución y Enseñanza del Piano y Violín</h3>
+          <p>Conservatorio de Castella, 2015</p>
+        </div>
+      </section>
+
+      <section class="links">
+        <h2>Enlaces</h2>
+        <p><a href="https://github.com/fightsthumbs" target="_blank">github.com/fightsthumbs</a></p>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
