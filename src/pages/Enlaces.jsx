@@ -3,6 +3,11 @@ import { usePageTitle } from '../lib/usePageTitle';
 
 const EXTERNAL_LINKS = [
   {
+    title: 'Atril Practice',
+    description: 'Práctica interactiva de lectura a primera vista para músicos',
+    url: '/misc/atril_practice.html',
+  },
+  {
     title: 'Laboratorio de Filtros',
     description: 'Espacio de experimentación con filtros ideales con componentes pasivos en serie',
     url: '/misc/lab_filtros.html',
